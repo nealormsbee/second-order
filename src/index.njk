@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Second Order
+permalink: /
+---
+{% if collections.posts.length %}
+<ul class="post-list">
+  {% for post in collections.posts %}
+  <li>
+    <h2 class="post-title"><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+    <p class="meta"><time datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate }}</time></p>
+    {% if post.data.description %}<p class="post-desc">{{ post.data.description }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="empty">No posts yet.</p>
+{% endif %}

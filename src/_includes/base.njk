@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ site.language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and title != site.title %}{{ title }} · {% endif %}{{ site.title }}</title>
+  {% if description %}
+  <meta name="description" content="{{ description }}">
+  {% else %}
+  <meta name="description" content="{{ site.tagline }}">
+  {% endif %}
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <p class="site-title"><a href="/">{{ site.title }}</a></p>
+      <p class="site-tagline">{{ site.tagline }}</p>
+      <nav class="site" aria-label="Primary">
+        <a href="/">Posts</a>
+        <a href="/about/">About</a>
+        <a href="/feed.xml">RSS</a>
+      </nav>
+    </header>
+    <main>
+      {{ content | safe }}
+    </main>
+    <footer class="site">
+      <p>{{ site.author }}</p>
+    </footer>
+  </div>
+</body>
+</html>

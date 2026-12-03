@@ -1,0 +1,159 @@
+:root {
+  --bg: #f7f4ef;
+  --fg: #1c1917;
+  --muted: #6b6560;
+  --rule: #ddd6cc;
+  --measure: 38rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 18px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", Times, serif;
+  line-height: 1.65;
+}
+
+.wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 2.75rem 1.25rem 4rem;
+}
+
+header.site {
+  margin-bottom: 3rem;
+}
+
+.site-title {
+  font-size: 1.85rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.site-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-tagline {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+  font-style: italic;
+}
+
+nav.site {
+  margin-top: 1.1rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+nav.site a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-right: 1.35rem;
+}
+
+nav.site a:hover {
+  color: var(--fg);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.post h1 {
+  margin: 0 0 0.4rem;
+  font-size: 2rem;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.post-list li {
+  margin: 0;
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.post-list li:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+.post-list a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.post-list a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.post-title {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.meta {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.8rem;
+}
+
+.post-desc {
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+}
+
+.prose p {
+  margin: 1em 0;
+}
+
+.prose a {
+  color: inherit;
+}
+
+.prose :first-child {
+  margin-top: 0;
+}
+
+.empty {
+  color: var(--muted);
+}
+
+footer.site {
+  margin-top: 4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.8rem;
+}
+
+footer.site p {
+  margin: 0;
+}
