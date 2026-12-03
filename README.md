@@ -11,6 +11,8 @@ A personal blog by Neal Ormsbee. Built with [Eleventy](https://www.11ty.dev/) an
 
 Files in `posts/` whose names start with `_` are templates only and are not published.
 
+Because this repository is public, keep unfinished drafts out of the repo.
+
 ## Preview locally
 
 ```sh
